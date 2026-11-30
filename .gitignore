@@ -1,3 +1,22 @@
-/backend/bin
-/backend/obj
+# Environment & Secrets
 .env
+.env.*
+!.env.example
+**/appsettings.Development.json
+**/appsettings.*.local.json
+
+# .NET
+/backend/bin/
+/backend/obj/
+.vs/
+
+# Next.js / Node
+/frontend/node_modules/
+/frontend/.next/
+/frontend/out/
+
+# Playwright E2E
+/e2e/node_modules/
+/e2e/test-results/
+/e2e/playwright-report/
+/e2e/blob-report/
